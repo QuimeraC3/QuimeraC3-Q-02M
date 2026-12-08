@@ -942,6 +942,8 @@
         .final-portal-active .quimera-letter.gold::after { opacity: 1; }
 
         #matrix-canvas, #phrase-canvas { contain: strict; }
+        /* el resplandor de los textos ya revelados ya no queda recortado en un rectángulo */
+        .laser-burn-effect.revealed { clip-path: none; -webkit-clip-path: none; }
         .bg-image { will-change: opacity; }
 
         html.is-hidden *, html.is-hidden *::before, html.is-hidden *::after { animation-play-state: paused !important; }
